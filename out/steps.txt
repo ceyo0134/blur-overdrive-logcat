@@ -1,0 +1,31 @@
+== devices
+List of devices attached
+emulator-5554	device
+
+== abilist
+x86_64,arm64-v8a
+== install (plain)
+Performing Streamed Install
+adb: failed to install blur-overdrive.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+
+== install (bypass low target sdk)
+Performing Streamed Install
+adb: failed to install blur-overdrive.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+
+== launch
+  bash arg: -p
+  bash arg: com.marmalade.blur
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.marmalade.blur, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.marmalade.blur"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.marmalade.blur"
+data="android.intent.category.LAUNCHER"
+** No activities found to run, monkey aborted.
+NO PROCESS (crashed or not running)
+NO PROCESS after 50s

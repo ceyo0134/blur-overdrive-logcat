@@ -1,0 +1,103 @@
+11-07 12:12:23.663   521   553 I ActivityManager: Start proc 1898:com.android.keychain/1000 for service {com.android.keychain/com.android.keychain.KeyChainService}
+11-07 12:12:24.034   521   553 I ActivityManager: Start proc 1930:com.android.printspooler/u0a103 for service {com.android.printspooler/com.android.printspooler.model.PrintSpoolerService}
+11-07 12:12:24.123   521   553 I ActivityManager: Start proc 1936:com.android.carrierdefaultapp/u0a108 for broadcast {com.android.carrierdefaultapp/com.android.carrierdefaultapp.CarrierDefaultBroadcastReceiver}
+11-07 12:12:24.439   521   553 I ActivityManager: Start proc 1985:com.google.process.gapps/u0a128 for content provider {com.google.android.gsf/com.google.android.gsf.settings.GoogleSettingsProvider}
+11-07 12:12:24.518   521   553 I ActivityManager: Start proc 2001:com.google.android.partnersetup/u0a125 for broadcast {com.google.android.partnersetup/com.google.android.partnersetup.PhoneStateReceiver}
+11-07 12:12:25.114   521   553 I ActivityManager: Start proc 2062:com.android.providers.calendar/u0a89 for broadcast {com.android.providers.calendar/com.android.providers.calendar.CalendarUpgradeReceiver}
+11-07 12:12:25.418   521   553 I ActivityManager: Start proc 2097:com.google.android.as.oss/u0a121 for service {com.google.android.as.oss/com.google.android.apps.miphone.astrea.grpc.AstreaGrpcService}
+11-07 12:12:25.428   521   553 I ActivityManager: Start proc 2133:android.process.media/u0a87 for content provider {com.android.providers.media/com.android.providers.media.LegacyMediaProvider}
+11-07 12:12:25.623   521   553 I ActivityManager: Start proc 2149:com.google.android.contacts/u0a155 for content provider {com.google.android.contacts/com.google.android.apps.contacts.othercontacts.OtherContactsProvider}
+11-07 12:12:25.645   521   553 I ActivityManager: Start proc 2155:com.android.localtransport/1000 for service {com.android.localtransport/com.android.localtransport.LocalTransportService}
+11-07 12:12:25.990  2227  2227 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-07 12:12:25.993  2227  2227 I AndroidRuntime: Using default boot image
+11-07 12:12:25.993  2227  2227 I AndroidRuntime: Leaving lock profiling enabled
+11-07 12:12:26.242     0     0 I init    : Sending signal 9 to service 'apexd' (pid 199) process group...
+11-07 12:12:26.117  2227  2227 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+11-07 12:12:26.118  2227  2227 W Monkey  : args: [-p, com.marmalade.blur, -c, android.intent.category.LAUNCHER, 1]
+11-07 12:12:26.118  2227  2227 W Monkey  :  arg: "com.marmalade.blur"
+11-07 12:12:26.118  2227  2227 W Monkey  : data="com.marmalade.blur"
+11-07 12:12:26.161   521   553 I ActivityManager: Start proc 2306:com.google.android.gm/u0a143 for content provider {com.google.android.gm/com.android.exchange.provider.ExchangeDirectoryProvider}
+11-07 12:12:26.166  2227  2227 I AndroidRuntime: VM exiting with result code -4.
+11-07 12:12:27.207   521   553 I ActivityManager: Start proc 2509:com.android.imsserviceentitlement/u0a117 for broadcast {com.android.imsserviceentitlement/com.android.imsserviceentitlement.ImsEntitlementReceiver}
+11-07 12:12:27.918   521   553 I ActivityManager: Start proc 2655:com.google.android.dialer/u0a129 for broadcast {com.google.android.dialer/com.android.dialer.theme.base.ThemeSettingReceiver}
+11-07 12:12:28.679   521   537 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:559) waiters=4 in android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int) for 201ms
+11-07 12:12:28.738   521   553 I ActivityManager: Start proc 2719:com.android.externalstorage/u0a84 for broadcast {com.android.externalstorage/com.android.externalstorage.MountReceiver}
+11-07 12:12:29.014   521   553 I ActivityManager: Start proc 2763:com.google.android.documentsui/u0a98 for broadcast {com.google.android.documentsui/com.android.documentsui.PreBootReceiver}
+11-07 12:12:29.124   521   553 I ActivityManager: Start proc 2767:com.google.android.apps.wallpaper/u0a161 for content provider {com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.provider.RecentWallpapersProvider}
+11-07 12:12:29.825   521   553 I ActivityManager: Start proc 2784:com.google.android.tts/u0a147 for service {com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTtsService}
+11-07 12:12:30.335     0     0 I init    : Sending signal 9 to service 'idmap2d' (pid 453) process group...
+11-07 12:12:30.345     0     0 I init    : Service 'idmap2d' (pid 453) received signal 9
+11-07 12:12:32.066   521  1833 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.ActivityManagerService$MainHandler.handleMessage(android.os.Message)(ActivityManagerService.java:1846) waiters=0 in boolean com.android.server.am.ActivityManagerService.isAppStartModeDisabled(int, java.lang.String) for 496ms
+11-07 12:12:32.119   521  1941 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.ActivityManagerService$MainHandler.handleMessage(android.os.Message)(ActivityManagerService.java:1846) waiters=4 in boolean com.android.server.am.ActivityManagerService.isAppStartModeDisabled(int, java.lang.String) for 392ms
+11-07 12:12:32.430   521   537 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=1 in void com.android.server.am.ContentProviderHelper.removeContentProvider(android.os.IBinder, boolean) for 228ms
+11-07 12:12:32.430   521   553 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=3 in void com.android.server.am.ProcessList.lambda$handleProcessStart$1(com.android.server.am.ProcessRecord, java.lang.String, int[], int, int, int, java.lang.String, java.lang.String, java.lang.String, long) for 214ms
+11-07 12:12:32.431   521   553 I ActivityManager: Start proc 3087:com.android.chrome/u0a150 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+11-07 12:12:32.431   521  2234 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=2 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 229ms
+11-07 12:12:32.432   521   560 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=0 in boolean com.android.server.am.ActivityManagerService$LocalService.isProfileOwner(int) for 243ms
+11-07 12:12:32.612   521   553 I ActivityManager: Start proc 3098:com.google.android.webview:webview_service/u0a134 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+11-07 12:12:33.334   521  2918 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=1 in int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int) for 311ms
+11-07 12:12:33.476   521   553 I ActivityManager: Start proc 3230:com.google.android.gms.unstable/u0a128 for service {com.google.android.gms/com.google.android.gms.droidguard.DroidGuardService}
+11-07 12:12:34.195   521   553 I ActivityManager: Start proc 3299:com.android.traceur/u0a115 for broadcast {com.android.traceur/com.android.traceur.Receiver}
+11-07 12:12:35.213   521   553 I ActivityManager: Start proc 3357:com.google.android.onetimeinitializer/u0a127 for broadcast {com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}
+11-07 12:12:35.966   521   553 I ActivityManager: Start proc 3448:com.android.camera2/u0a144 for broadcast {com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}
+11-07 12:12:36.347   521   553 I ActivityManager: Start proc 3482:com.android.dynsystem/1000 for broadcast {com.android.dynsystem/com.android.dynsystem.BootCompletedReceiver}
+11-07 12:12:37.036   994  2105 D NetworkMonitor/100: Forcing reevaluation for UID 10128. Dns signal count: 0
+11-07 12:12:37.179   521   553 I ActivityManager: Start proc 3544:com.android.intentresolver/u0a91 for broadcast {com.android.intentresolver/com.android.intentresolver.ChooserActivityReEnabler}
+11-07 12:12:37.232   521   553 I ActivityManager: Start proc 3549:com.android.dynsystem:dynsystem/1000 for service {com.android.dynsystem/com.android.dynsystem.DynamicSystemInstallationService}
+11-07 12:12:37.972  1410  1511 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:38.153   521   553 I ActivityManager: Start proc 3634:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcBootCompletedReceiver}
+11-07 12:12:38.520   335   335 I Zygote  : Process 3544 exited due to signal 9 (Killed)
+11-07 12:12:38.549   521   553 I ActivityManager: Start proc 3668:com.android.shell/2000 for broadcast {com.android.shell/com.android.shell.HeapDumpReceiver}
+11-07 12:12:38.685   335   335 I Zygote  : Process 3634 exited due to signal 9 (Killed)
+11-07 12:12:39.006  1410  2094 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:39.186   521   553 I ActivityManager: Start proc 3743:com.google.android.configupdater/u0a130 for broadcast {com.google.android.configupdater/com.google.android.configupdater.MainReceiver}
+11-07 12:12:39.873  1410  3319 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:40.056   521   576 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.MigrateDaJob$MigrateDaJobService in 1000ms for connection
+11-07 12:12:40.056   521   576 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.UpgradeJob$UpgradeJobService in 11000ms for connection
+11-07 12:12:40.056   521   576 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.BootCompletedJob$BootCompletedJobService in 21000ms for connection
+11-07 12:12:40.056   521   576 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/androidx.work.impl.background.systemjob.SystemJobService in 31000ms for connection
+11-07 12:12:40.098   521   553 I ActivityManager: Start proc 3816:com.google.android.packageinstaller/u0a93 for broadcast {com.google.android.packageinstaller/com.android.packageinstaller.TemporaryFileManager}
+11-07 12:12:40.201   521   553 I ActivityManager: Start proc 3830:com.google.android.rkpdapp/u0a180 for service {com.google.android.rkpdapp/com.android.rkpdapp.service.RemoteProvisioningService}
+11-07 12:12:40.231   335   335 I Zygote  : Process 2306 exited due to signal 9 (Killed)
+11-07 12:12:40.652   521   553 I ActivityManager: Start proc 3851:com.google.android.projection.gearhead:shared/u0a123 for broadcast {com.google.android.projection.gearhead/com.google.android.apps.auto.components.app.fzero.FzeroReceiver}
+11-07 12:12:40.679  1410  1410 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:41.315   994  2105 D NetworkMonitor/100: Forcing reevaluation for UID 10128. Dns signal count: 0
+11-07 12:12:41.637   521   553 I ActivityManager: Start proc 3905:com.google.android.gm/u0a143 for broadcast {com.google.android.gm/com.google.android.libraries.internal.growth.growthkit.tiktok.GrowthKitBootCompletedListener_Receiver}
+11-07 12:12:41.803   394   394 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+11-07 12:12:42.125  1410  3129 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:42.451   521   553 I ActivityManager: Start proc 4001:com.google.android.settings.intelligence/u0a118 for broadcast {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}
+11-07 12:12:42.847  1410  1410 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:43.234   521   560 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:559) waiters=4 in boolean com.android.server.am.ActivityManagerService$LocalService.isProfileOwner(int) for 109ms
+11-07 12:12:43.402   521   553 I ActivityManager: Start proc 4065:com.google.android.settings.intelligence/u0a118 for broadcast {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}
+11-07 12:12:43.406   335   335 I Zygote  : Process 4001 exited due to signal 9 (Killed)
+11-07 12:12:46.246     0     0 I init    : Sending signal 9 to service 'vendor.drm-clearkey-service' (pid 3913) process group...
+11-07 12:12:46.885   521   553 I ActivityManager: Start proc 4249:com.android.emergency/u0a162 for content provider {com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}
+11-07 12:12:46.950   521   553 I ActivityManager: Start proc 4256:com.google.android.apps.messaging/u0a131 for content provider {com.google.android.apps.messaging/com.google.android.apps.messaging.settings.search.MessagesSearchIndexablesProvider}
+11-07 12:12:47.069   521   553 I ActivityManager: Start proc 4266:com.google.android.gms.ui/u0a128 for content provider {com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}
+11-07 12:12:47.101   521   553 I ActivityManager: Start proc 4284:com.google.android.healthconnect.controller/u0a187 for content provider {com.google.android.healthconnect.controller/com.android.healthconnect.controller.searchindexables.HealthConnectSearchIndexablesProvider}
+11-07 12:12:47.146  1410  3324 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:47.187   521   553 I ActivityManager: Start proc 4286:com.google.android.marvin.talkback/u0a138 for content provider {com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}
+11-07 12:12:47.361  1410  1410 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:48.899     0     0 I init    : Sending signal 9 to service 'idmap2d' (pid 3231) process group...
+11-07 12:12:48.911     0     0 I init    : Service 'idmap2d' (pid 3231) received signal 9
+11-07 12:12:49.765   521  2917 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=1 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 118ms
+11-07 12:12:51.484   994  2105 D NetworkMonitor/100: Forcing reevaluation for UID 10128. Dns signal count: 0
+11-07 12:12:53.242  1410  3324 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:53.290  1410  1410 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:54.101  1410  2096 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:54.107  1410  1410 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:55.660  1410  2096 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:55.677  1410  1410 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:56.014  1410  1410 I GCoreUlr: Unbound from all signal providers.
+11-07 12:12:56.868   521   553 I ActivityManager: Start proc 4595:com.google.android.googlequicksearchbox/u0a132 for broadcast {com.google.android.googlequicksearchbox/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+11-07 12:13:00.216     0     0 I init    : Sending signal 9 to service 'idmap2d' (pid 4410) process group...
+11-07 12:13:00.227     0     0 I init    : Service 'idmap2d' (pid 4410) received signal 9
+11-07 12:13:00.755   521   553 I ActivityManager: Start proc 4686:com.google.android.apps.messaging:rcs/u0a131 for service {com.google.android.apps.messaging/com.google.android.ims.service.JibeService}
+11-07 12:13:04.521   521   553 I ActivityManager: Start proc 4819:com.google.android.webview/u0a134 for broadcast {com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+11-07 12:13:06.266   521   576 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.appsearchindexing.impl.AppSearchIndexUpdateJobService in 1000ms for connection
+11-07 12:13:06.266   521   576 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 11000ms for connection
+11-07 12:13:06.266   521   576 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 21000ms for connection
+11-07 12:13:06.340   335   335 I Zygote  : Process 4065 exited due to signal 9 (Killed)
+11-07 12:13:07.686   521   553 I ActivityManager: Start proc 4883:com.google.android.settings.intelligence/u0a118 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.ComputeNewInferencesJobService}
+11-07 12:13:10.851   521   536 W system_server: Long monitor contention with owner ActivityManager (552) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=3 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 140ms
+11-07 12:13:14.492     0     0 I init    : Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5062) process group...
