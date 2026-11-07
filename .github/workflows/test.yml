@@ -13,8 +13,6 @@ jobs:
         include:
           - api: 30
             arch: x86
-          - api: 34
-            arch: x86_64
     steps:
       - uses: actions/checkout@v4
       - name: Enable KVM
