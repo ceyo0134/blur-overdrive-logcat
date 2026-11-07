@@ -1,0 +1,41 @@
+name: run-blur
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  emu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - api: 30
+            arch: x86
+          - api: 34
+            arch: x86_64
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run game in emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: ${{ matrix.arch }}
+          target: google_apis
+          disable-animations: true
+          script: bash ./run.sh ${{ matrix.api }}
+      - name: Push logs
+        if: always()
+        run: |
+          git config user.name ci && git config user.email ci@example.com
+          git checkout --orphan logs-${{ matrix.api }}
+          git rm -rf . -q || true
+          mkdir -p out && cp -r /tmp/out/* out/ 2>/dev/null || echo "no output" > out/none.txt
+          git add out && git commit -m "logs api ${{ matrix.api }}" -q
+          git push -f origin logs-${{ matrix.api }}
