@@ -1,0 +1,28 @@
+== devices
+List of devices attached
+emulator-5554	device
+
+== abilist
+x86,armeabi-v7a,armeabi
+== install (plain)
+Performing Streamed Install
+Success
+package:com.marmalade.blur
+== launch
+  bash arg: -p
+  bash arg: com.marmalade.blur
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.marmalade.blur, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.marmalade.blur"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.marmalade.blur"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=63ms (0ms mobile, 0ms wifi, 63ms not connected)
+3744
+3744

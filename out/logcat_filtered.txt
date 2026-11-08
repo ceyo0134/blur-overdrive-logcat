@@ -1,0 +1,255 @@
+11-08 17:11:30.853  1477  1477 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-08 17:11:30.855  1477  1477 I AndroidRuntime: Using default boot image
+11-08 17:11:30.856  1477  1477 I AndroidRuntime: Leaving lock profiling enabled
+11-08 17:11:31.038   491   533 I ActivityManager: Start proc 1532:com.google.android.cellbroadcastreceiver/u0a164 for broadcast {com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}
+11-08 17:11:31.248   491   533 I ActivityManager: Start proc 1554:com.android.cellbroadcastreceiver/u0a77 for content provider {com.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.LegacyCellBroadcastContentProvider}
+11-08 17:11:31.753   491   533 I ActivityManager: Start proc 1605:com.google.process.gservices/u0a122 for content provider {com.google.android.gsf/com.google.android.gsf.gservices.GservicesProvider}
+11-08 17:11:31.819   491   533 I ActivityManager: Start proc 1631:com.google.android.providers.media.module/u0a166 for service {com.google.android.providers.media.module/com.android.providers.media.fuse.ExternalStorageServiceImpl}
+11-08 17:11:31.908   491   533 I ActivityManager: Start proc 1653:com.google.android.googlequicksearchbox:interactor/u0a123 for service {com.google.android.googlequicksearchbox/com.google.android.voiceinteraction.GsaVoiceInteractionService}
+11-08 17:11:32.070     0     0 I init    : Sending signal 9 to service 'ranchu-setup' (pid 1560) process group...
+11-08 17:11:31.982  1477  1477 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-08 17:11:32.002   491   533 I ActivityManager: Start proc 1681:com.google.android.apps.messaging:rcs/u0a135 for service {com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService}
+11-08 17:11:32.020  1477  1477 D AndroidRuntime: Shutting down VM
+11-08 17:11:32.053  1477  1662 I AndroidRuntime: NOTE: attach of thread 'Binder:1477_1' failed
+11-08 17:11:32.319     0     0 I init    : Sending signal 9 to service 'idmap2d' (pid 422) process group...
+11-08 17:11:32.088   491   533 I ActivityManager: Start proc 1695:com.android.ims.rcsservice/1001 for added application com.android.ims.rcsservice
+11-08 17:11:32.181   491   533 I ActivityManager: Start proc 1728:com.android.emulator.multidisplay/1000 for added application com.android.emulator.multidisplay
+11-08 17:11:32.593     0     0 I init    : Service 'idmap2d' (pid 422) received signal 9
+11-08 17:11:32.448   491   533 I ActivityManager: Start proc 1778:com.google.android.sdksetup/u0a153 for top-activity {com.google.android.sdksetup/com.google.android.sdksetup.DefaultActivity}
+11-08 17:11:32.854   491   533 I ActivityManager: Start proc 1830:com.google.process.gapps/u0a122 for content provider {com.google.android.gsf/com.google.android.gsf.settings.GoogleSettingsProvider}
+11-08 17:11:33.031   491   533 I ActivityManager: Start proc 1884:com.google.android.apps.youtube.music/u0a128 for service {com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.mediabrowser.MusicBrowserService}
+11-08 17:11:33.082   491   533 I ActivityManager: Start proc 1896:com.google.android.googlequicksearchbox:search/u0a123 for service {com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.mediabrowser.PodcastsMediaBrowserService}
+11-08 17:11:33.107   491   533 I ActivityManager: Start proc 1916:com.google.android.youtube/u0a141 for service {com.google.android.youtube/com.google.android.apps.youtube.app.extensions.mediabrowser.impl.MainAppMediaBrowserService}
+11-08 17:11:33.218   491   520 I ActivityManager: Start proc 1951:android.process.media/u0a80 for content provider {com.android.providers.media/com.android.providers.media.LegacyMediaProvider}
+11-08 17:11:33.771   282   282 I Zygote  : Process 1778 exited due to signal 9 (Killed)
+11-08 17:11:34.195   491  2078 I ActivityManager: Start proc 2130:com.android.managedprovisioning/u0a88 for broadcast {com.android.managedprovisioning/com.android.managedprovisioning.ota.PreBootListener}
+11-08 17:11:35.268   491   533 I ActivityManager: Start proc 2270:com.android.keychain/1000 for service {com.android.keychain/com.android.keychain.KeyChainService}
+11-08 17:11:35.511   491  2069 W system_server: Long monitor contention with owner Binder:491_13 (1808) at void com.android.server.am.ActivityManagerService.notifyPackageUse(java.lang.String, int)(ActivityManagerService.java:3134) waiters=6 in boolean com.android.server.am.ActivityManagerService.isAppStartModeDisabled(int, java.lang.String) for 150ms
+11-08 17:11:35.813   491   533 I ActivityManager: Start proc 2355:com.google.android.partnersetup/u0a116 for content provider {com.google.android.partnersetup/com.google.android.partnersetup.RlzAppProvider}
+11-08 17:11:35.931   491   643 D WifiClientModeImpl: Received signal strength thresholds: []
+11-08 17:11:35.949   491   533 I ActivityManager: Start proc 2379:com.android.localtransport/1000 for service {com.android.localtransport/com.android.localtransport.LocalTransportService}
+11-08 17:11:36.538   491   533 I ActivityManager: Start proc 2467:com.google.android.syncadapters.contacts/u0a134 for content provider {com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+11-08 17:11:37.311  1631  1649 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.marmalade.blur. Reason: op android:read_external_storage
+11-08 17:11:37.457   491   533 I ActivityManager: Start proc 2519:com.google.android.gm/u0a131 for content provider {com.google.android.gm/com.android.exchange.provider.ExchangeDirectoryProvider}
+11-08 17:11:37.511   491   548 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/base.apk pkg=com.marmalade.blur isa=x86 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/oat classLoaderContext=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]}
+11-08 17:11:37.922   426   441 V installd: DexInv: --- BEGIN '/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/base.apk' ---
+11-08 17:11:38.475  1112  2447 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:38.796   491   533 I ActivityManager: Start proc 2601:com.android.printspooler/u0a97 for service {com.android.printspooler/com.android.printspooler.model.PrintSpoolerService}
+11-08 17:11:38.948  2545  2545 W dex2oat32: /apex/com.android.art/bin/dex2oat32 --zip-fd=7 --zip-location=base.apk --input-vdex-fd=-1 --output-vdex-fd=9 --oat-fd=8 --oat-location=/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/oat/x86/base.odex --instruction-set=x86 --instruction-set-variant=x86 --instruction-set-features=default --runtime-arg -Xbootclasspath:/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/core-icu4j.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/framework-atb-backward-compatibility.jar --runtime-arg -Xms64m --runtime-arg -Xmx512m --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --swap-fd=10 --classpath-dir=/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q== --class-loader-context=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]} --generate-mini-debug-info --compact-dex-level=none --runtime-arg -Xtarget-sdk-version:17 --runtime-arg -Xhidden-api-policy:enabled --compilation-reason=install
+11-08 17:11:38.988  2545  2545 I dex2oat32: /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=speed-profile --classpath-dir=/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q== --class-loader-context=PCL[]{PCL[/system/framework/android.test.base.jar]#PCL[/system/framework/org.apache.http.legacy.jar]} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=install
+11-08 17:11:39.162   491   533 I ActivityManager: Start proc 2687:com.google.android.webview:webview_service/u0a143 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+11-08 17:11:39.481  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:40.053   491   533 I ActivityManager: Start proc 2773:com.android.providers.calendar/u0a89 for broadcast {com.android.providers.calendar/com.android.providers.calendar.CalendarUpgradeReceiver}
+11-08 17:11:40.290   920  2211 D NetworkMonitor/101: Forcing reevaluation for UID 10122. Dns signal count: 0
+11-08 17:11:40.312   491   533 I ActivityManager: Start proc 2807:com.android.externalstorage/u0a91 for broadcast {com.android.externalstorage/com.android.externalstorage.MountReceiver}
+11-08 17:11:40.584   491   533 I ActivityManager: Start proc 2851:com.google.android.apps.photos/u0a132 for broadcast {com.google.android.apps.photos/com.google.android.apps.photos.sdcard.envcache.ExternalStorageStateChangeBroadcastReceiver}
+11-08 17:11:40.959   282   282 I Zygote  : Process 1030 exited due to signal 9 (Killed)
+11-08 17:11:41.044   282   282 I Zygote  : Process 1074 exited due to signal 9 (Killed)
+11-08 17:11:41.105  1112  2447 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:41.166  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:41.403     0     0 I init    : Untracked pid 2303 received signal 1
+11-08 17:11:41.560   491   533 I ActivityManager: Start proc 2909:com.google.android.gms.unstable/u0a122 for service {com.google.android.gms/com.google.android.gms.droidguard.DroidGuardService}
+11-08 17:11:43.130   491   533 I ActivityManager: Start proc 2995:com.google.android.documentsui/u0a83 for broadcast {com.google.android.documentsui/com.android.documentsui.PreBootReceiver}
+11-08 17:11:43.892   282   282 I Zygote  : Process 1374 exited due to signal 9 (Killed)
+11-08 17:11:43.894   491   533 I ActivityManager: Start proc 3049:com.google.android.apps.docs/u0a142 for content provider {com.google.android.apps.docs/com.google.android.apps.docs.storagebackend.StorageBackendContentProvider}
+11-08 17:11:44.203     0     0 I init    : Sending signal 9 to service 'apexd' (pid 214) process group...
+11-08 17:11:44.157   282   282 I Zygote  : Process 1394 exited due to signal 9 (Killed)
+11-08 17:11:44.415   491   533 I ActivityManager: Start proc 3124:com.android.dialer/u0a114 for broadcast {com.android.dialer/com.android.dialer.app.calllog.CallLogReceiver}
+11-08 17:11:44.689   282   282 I Zygote  : Process 1554 exited due to signal 9 (Killed)
+11-08 17:11:44.690   491   533 I ActivityManager: Start proc 3177:com.google.android.calendar/u0a140 for broadcast {com.google.android.calendar/com.google.android.calendar.SyncUpgradeReceiver}
+11-08 17:11:44.908   491   533 I ActivityManager: Start proc 3205:com.google.android.ims/u0a118 for broadcast {com.google.android.ims/com.google.android.ims.receivers.CarrierConfigChangedReceiver}
+11-08 17:11:45.554   491   533 I ActivityManager: Start proc 3265:com.android.camera2/u0a133 for broadcast {com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}
+11-08 17:11:45.607   282   282 I Zygote  : Process 1323 exited due to signal 9 (Killed)
+11-08 17:11:45.674   491   533 I ActivityManager: Start proc 3293:com.android.contacts/u0a117 for broadcast {com.android.contacts/com.android.contacts.interactions.OnBootOrUpgradeReceiver}
+11-08 17:11:45.776   282   282 I Zygote  : Process 2130 exited due to signal 9 (Killed)
+11-08 17:11:45.925   491   533 I ActivityManager: Start proc 3321:com.android.dynsystem/1000 for broadcast {com.android.dynsystem/com.android.dynsystem.BootCompletedReceiver}
+11-08 17:11:46.025   491   533 I ActivityManager: Start proc 3349:com.google.android.apps.messaging/u0a135 for service {com.google.android.apps.messaging/com.google.android.apps.messaging.rcsmigration.RcsMigrationService}
+11-08 17:11:46.039   491   533 I ActivityManager: Start proc 3359:com.android.managedprovisioning/u0a88 for broadcast {com.android.managedprovisioning/com.android.managedprovisioning.BootReminder}
+11-08 17:11:46.064   282   282 I Zygote  : Process 1884 exited due to signal 9 (Killed)
+11-08 17:11:46.182   491   533 I ActivityManager: Start proc 3394:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcBootCompletedReceiver}
+11-08 17:11:46.194   282   282 I Zygote  : Process 2379 exited due to signal 9 (Killed)
+11-08 17:11:46.208   282   282 I Zygote  : Process 2270 exited due to signal 9 (Killed)
+11-08 17:11:46.439   282   282 I Zygote  : Process 1916 exited due to signal 9 (Killed)
+11-08 17:11:46.441   491   533 I ActivityManager: Start proc 3451:com.android.shell/2000 for broadcast {com.android.shell/com.android.shell.HeapDumpReceiver}
+11-08 17:11:46.508   282   282 I Zygote  : Process 2601 exited due to signal 9 (Killed)
+11-08 17:11:46.527  1112  1503 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:46.637  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:47.012   282   282 I Zygote  : Process 2995 exited due to signal 9 (Killed)
+11-08 17:11:47.014   491   533 I ActivityManager: Start proc 3516:com.android.traceur/u0a109 for broadcast {com.android.traceur/com.android.traceur.Receiver}
+11-08 17:11:47.047   282   282 I Zygote  : Process 2851 exited due to signal 9 (Killed)
+11-08 17:11:47.136  2545  2932 W dex2oat32: Verification of void com.ideaworks3d.marmalade.LoaderThread.<init>(com.ideaworks3d.marmalade.LoaderActivity, android.content.res.AssetManager, java.io.File) took 169.902ms (1271.31 bytecodes/s) (4640B approximate peak alloc)
+11-08 17:11:47.559   491   533 I ActivityManager: Start proc 3580:com.google.android.apps.photos/u0a132 for service {com.google.android.apps.photos/com.google.android.apps.photos.dbprocessor.impl.DatabaseProcessorJobService}
+11-08 17:11:47.651  2545  2545 W dex2oat32: Compilation of void com.ideaworks3d.marmalade.LoaderThread.onAccelNative(float, float, float) took 292.839ms
+11-08 17:11:48.914   426   441 V installd: DexInv: --- END '/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/base.apk' (success) ---
+11-08 17:11:48.984   491   548 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.marmalade.blur token=1 restoreSet=0
+11-08 17:11:49.115   282   282 I Zygote  : Process 3394 exited due to signal 9 (Killed)
+11-08 17:11:49.210  1631  2302 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.marmalade.blur. Reason: op android:read_external_storage
+11-08 17:11:49.511  1653  1653 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 (has extras) }
+11-08 17:11:49.512  1631  1631 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.marmalade.blur. Reason: package android.intent.action.PACKAGE_ADDED
+11-08 17:11:49.561   694   694 D AvrcpMediaPlayerList: Name of package changed: com.marmalade.blur
+11-08 17:11:50.191  3706  3706 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-08 17:11:50.214  3706  3706 I AndroidRuntime: Using default boot image
+11-08 17:11:50.214  3706  3706 I AndroidRuntime: Leaving lock profiling enabled
+11-08 17:11:50.451  3706  3706 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+11-08 17:11:50.451  3706  3706 W Monkey  : args: [-p, com.marmalade.blur, -c, android.intent.category.LAUNCHER, 1]
+11-08 17:11:50.452  3706  3706 W Monkey  :  arg: "com.marmalade.blur"
+11-08 17:11:50.452  3706  3706 W Monkey  : data="com.marmalade.blur"
+11-08 17:11:50.576   491  1784 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity} from uid 2000
+11-08 17:11:50.708   491   533 I ActivityManager: Start proc 3744:com.marmalade.blur/u0a167 for pre-top-activity {com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity}
+11-08 17:11:50.751  3706  3706 I AndroidRuntime: VM exiting with result code 0.
+11-08 17:11:50.777  3744  3744 W .marmalade.blu: Unexpected CPU variant for X86 using defaults: x86
+11-08 17:11:51.160  3744  3744 I .marmalade.blu: The ClassLoaderContext is a special shared library.
+11-08 17:11:51.233  3744  3744 V s3eGooglePlayGamesActivity: onCreate called
+11-08 17:11:51.256  3744  3744 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libblur.so" has no DT_SONAME (will use libblur.so instead) and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/missing-soname-enforced-for-api-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:51.260  3744  3744 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libblur.so" has text relocations and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/Text-Relocations-Enforced-for-API-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:51.276   491   524 W ActivityTaskManager: Showing SDK deprecation warning for package com.marmalade.blur
+11-08 17:11:51.296  1112  2771 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+11-08 17:11:51.307  1355  2764 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+11-08 17:11:51.314  3744  3744 V s3eGooglePlayGamesActivity: onStart called
+11-08 17:11:51.352  1355  2764 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://QotUmCOk8wECGLJw24G43qMvkRXtz1iJijiDmCbtOl7Ohv55LE4NtHqrfJQOOWgiC7Ft_Mo2BSBw1uarLEgrlg==@com.marmalade.blur/ was not found. Marking affiliation data as stale...
+11-08 17:11:51.359  1112  3683 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+11-08 17:11:52.105   491  2076 W system_server: Long monitor contention with owner android.bg (531) at int com.android.server.am.ActivityManagerService.broadcastIntentWithFeature(android.app.IApplicationThread, java.lang.String, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], int, android.os.Bundle, boolean, boolean, int)(ActivityManagerService.java:16749) waiters=2 in boolean com.android.server.am.ActivityManagerService.isAppStartModeDisabled(int, java.lang.String) for 125ms
+11-08 17:11:52.480   491   533 I ActivityManager: Start proc 3794:com.google.android.apps.maps/u0a137 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.navigation.service.detection.StartDetectionReceiver}
+11-08 17:11:52.592  1112  2447 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:53.086   491  2072 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{d59ce28 u0 com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity}, surfaceController Surface(name=com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity)/@0x202f44e
+11-08 17:11:53.101   491  2072 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{482e83d u0 com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity}, surfaceController Surface(name=com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity)/@0x405f96f
+11-08 17:11:53.338  3744  3744 V s3eGooglePlayGamesActivity: onSignInFailed called
+11-08 17:11:53.348  3744  3744 E .marmalade.blu: No implementation found for void com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity.native_INITIALIZATION(int, java.lang.String) (tried Java_com_ideaworks3d_marmalade_s3egoogleplaygames_s3eGooglePlayGamesActivity_native_1INITIALIZATION and Java_com_ideaworks3d_marmalade_s3egoogleplaygames_s3eGooglePlayGamesActivity_native_1INITIALIZATION__ILjava_lang_String_2)
+11-08 17:11:53.348  3744  3744 V s3eGooglePlayGamesActivity: No native handlers installed for native_INITIALIZATION yet (this is expected as it is the main activity), Google Play reported: 2 Unknown error
+11-08 17:11:53.468   491  2072 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{482e83d u0 com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity}, surfaceController Surface(name=com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity)/@0x405f96f
+11-08 17:11:53.568  3744  3779 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libflurry_ext.so" has no DT_SONAME (will use libflurry_ext.so instead) and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/missing-soname-enforced-for-api-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:53.569  3744  3779 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libflurry_ext.so" has text relocations and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/Text-Relocations-Enforced-for-API-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:53.616  1112  2447 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:53.667  3744  3779 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libs3eandroidhelper_ext.so" has no DT_SONAME (will use libs3eandroidhelper_ext.so instead) and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/missing-soname-enforced-for-api-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:53.742  3744  3779 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libs3eandroidmarketbilling_ext.so" has no DT_SONAME (will use libs3eandroidmarketbilling_ext.so instead) and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/missing-soname-enforced-for-api-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:53.742  3744  3779 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libs3eandroidmarketbilling_ext.so" has text relocations and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/Text-Relocations-Enforced-for-API-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:53.775  3744  3779 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libs3efacebook_ext.so" has no DT_SONAME (will use libs3efacebook_ext.so instead) and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/missing-soname-enforced-for-api-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:53.776  3744  3779 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libs3efacebook_ext.so" has text relocations and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/Text-Relocations-Enforced-for-API-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:53.786  3744  3779 W linker  : Warning: "/data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/lib/arm/libs3egoogleplaygames_ext.so" has no DT_SONAME (will use libs3egoogleplaygames_ext.so instead) and will not work when the app moves to API level 23 or later (https://android.googlesource.com/platform/bionic/+/master/missing-soname-enforced-for-api-level-23) (allowing for now because this app's target API level is still 17)
+11-08 17:11:53.819  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:11:54.547   282   282 I Zygote  : Process 2807 exited due to signal 9 (Killed)
+11-08 17:11:54.942   491   533 I ActivityManager: Start proc 3865:com.google.android.gms.ui/u0a122 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+11-08 17:11:55.055   491   531 W system_server: Failed to determine oat file name for dex location /data/app/~~GyiI6B1-vtH7mcCEy9WmrA==/com.marmalade.blur-ouMeIZhFiHYzA7cepFjH7Q==/base.apk: Dalvik cache directory does not exist
+11-08 17:11:55.055   491   531 D ArtManagerInternalImpl: /data/misc/iorapd/com.marmalade.blur/1001001/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity/compiled_traces/compiled_trace.pb doesn't exist
+11-08 17:11:55.056   491   531 I ActivityTaskManager: Displayed com.marmalade.blur/com.ideaworks3d.marmalade.s3egoogleplaygames.s3eGooglePlayGamesActivity: +1s678ms
+11-08 17:11:57.246  3744  3779 I marmalade: Audio initialised with 24
+11-08 17:11:57.254  3744  3779 W .marmalade.blu: Attempt to remove invalid index 657 (bottom=1 top=6)
+11-08 17:11:57.254  3744  3779 W .marmalade.blu: JNI WARNING: DeleteLocalRef(0x2916) failed to find entry
+11-08 17:11:57.254  3744  3779 D Flurry  : s3eFlurryStartSession
+11-08 17:11:57.286  1002  1663 W TelephonyPermissions: reportAccessDeniedToReadIdentifiers:com.marmalade.blur:getDeviceId:1
+11-08 17:11:57.896   491   533 I ActivityManager: Start proc 3971:com.google.android.apps.wallpaper/u0a151 for broadcast {com.google.android.apps.wallpaper/com.android.wallpaper.module.RotationWallpaperUpdateReceiver}
+11-08 17:11:58.104  3744  3779 I marmalade: Initialising s3eAndroidLVL
+11-08 17:11:58.105  3744  3779 I marmalade: ** Android Public Key=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAowh04Jm7PmVO6J6gjd6QlljD0sr/qDQj4Bw+yqwsdzbKg3MKgiDSnAJjA6rY7VwN3CRM3KOI6U6gsAOXuij6jlQxk/UTvo7kGI2cqApCAG2mY6ThoW2xM9YVj7h4W2oCflz0agSyiKxiJvOhocBfE46vyB3uLF1vPhDcc7zqfhzgYrrct92PUP2RCx0eW5AoboBGdX88dLhM65LM0Kj1njtMPVXb3sTsEy6TPdjLaQztB/B1TtV/E3vEG5bio7/bOtvNqLVr2sIOFNW1hubPmlZSlxWREUvuVIZJeFj39QZumhrpa6R+pubSeX7hbUB7+RZVNcygOp2SGU5W559BawIDAQAB
+11-08 17:11:58.121  3744  3779 I marmalade: ** Checking for existance of OBB directory: 'rst://Android/obb', result = 1
+11-08 17:11:58.122  3744  3779 I marmalade: ** Checking for existence of default expansion file
+11-08 17:11:58.129  3744  3779 I marmalade: ** File not found: rst://Android/obb/com.marmalade.blur/main.1001001.com.marmalade.blur.obb
+11-08 17:11:58.132  3744  3779 I marmalade: ** Initialising s3eAndroidLVL...
+11-08 17:11:58.134  3744  3779 I Marmalade: AndroidLVL::initialiseAndroidLVL
+11-08 17:11:58.134  3744  3779 I Marmalade: CheckerCallback::checkLicense
+11-08 17:11:58.134  3744  3779 I Marmalade: packageName = com.marmalade.blur
+11-08 17:11:58.173  3744  3779 I marmalade: ** Initial s3eAndroidLVLState: Waiting...
+11-08 17:11:58.174  3744  3779 I marmalade: ** Root RAM Directory: ram:///
+11-08 17:11:58.219   491   533 I ActivityManager: Start proc 4005:com.android.vending/u0a139 for service {com.android.vending/com.android.vending.licensing.LicensingService}
+11-08 17:11:58.278  3744  3744 I LicenseChecker: Calling checkLicense on service for com.marmalade.blur
+11-08 17:11:58.405  3744  3779 I TetheringManager: registerTetheringEventCallback:com.marmalade.blur
+11-08 17:11:58.405  3744  3779 I marmalade: ** s3eAndroidState Changed: Waiting...
+11-08 17:11:58.466  3744  3779 I marmalade: ** LVL State=LS_GETTING_LICENSE
+11-08 17:11:58.479  3744  3779 I marmalade: ** Download %-age: 50
+11-08 17:11:58.626   282   282 I Zygote  : Process 2467 exited due to signal 9 (Killed)
+11-08 17:11:58.717   282   282 I Zygote  : Process 2687 exited due to signal 9 (Killed)
+11-08 17:12:00.266   491   533 I ActivityManager: Start proc 4046:com.google.android.apps.youtube.music/u0a128 for broadcast {com.google.android.apps.youtube.music/com.google.android.libraries.youtube.mdx.background.MdxBackgroundScanBootReceiver}
+11-08 17:12:00.342   282   282 I Zygote  : Process 2519 exited due to signal 9 (Killed)
+11-08 17:12:00.344  3744  4003 I Marmalade: CheckerCallback::dontAllow
+11-08 17:12:00.347  3744  3779 I marmalade: ** s3eAndroidState Changed: Success
+11-08 17:12:00.420   282   282 I Zygote  : Process 1532 exited due to signal 9 (Killed)
+11-08 17:12:01.364   491   533 I ActivityManager: Start proc 4144:com.google.android.configupdater/u0a120 for broadcast {com.google.android.configupdater/com.google.android.configupdater.MainReceiver}
+11-08 17:12:01.638   491   533 I ActivityManager: Start proc 4192:com.google.android.deskclock/u0a129 for broadcast {com.google.android.deskclock/com.android.deskclock.AlarmInitReceiver}
+11-08 17:12:01.652   282  4193 I Zygote  : Process 3265 exited due to signal 9 (Killed)
+11-08 17:12:01.802   491   533 I ActivityManager: Start proc 4223:com.google.android.gm/u0a131 for broadcast {com.google.android.gm/com.google.android.gm.GoogleMailDeviceStartupReceiver}
+11-08 17:12:01.943   282   282 I Zygote  : Process 3293 exited due to signal 9 (Killed)
+11-08 17:12:02.721   491   548 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/.job.GmailInitialSetupJob$GmailInitialSetupJobService in 1000ms for connection
+11-08 17:12:02.721   491   548 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.UpgradeJob$UpgradeJobService in 11000ms for connection
+11-08 17:12:02.722   491   548 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.MigrateDaJob$MigrateDaJobService in 21000ms for connection
+11-08 17:12:02.727   282   282 I Zygote  : Process 3321 exited due to signal 9 (Killed)
+11-08 17:12:02.736   491   533 I ActivityManager: Start proc 4273:com.google.android.gm/u0a131 for broadcast {com.google.android.gm/com.google.android.libraries.notifications.entrypoints.restart.RestartReceiver}
+11-08 17:12:02.752   282   282 I Zygote  : Process 4223 exited due to signal 9 (Killed)
+11-08 17:12:03.760   282   282 I Zygote  : Process 2355 exited due to signal 9 (Killed)
+11-08 17:12:04.162   282   282 I Zygote  : Process 3124 exited due to signal 9 (Killed)
+11-08 17:12:04.336   491   533 I ActivityManager: Start proc 4357:com.android.chrome/u0a127 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+11-08 17:12:04.554   282   282 I Zygote  : Process 3359 exited due to signal 9 (Killed)
+11-08 17:12:04.784   491   687 I ActivityManager: Start proc 4425:com.google.android.onetimeinitializer/u0a152 for broadcast {com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}
+11-08 17:12:04.885   491   533 I ActivityManager: Start proc 4451:com.google.android.packageinstaller/u0a81 for broadcast {com.google.android.packageinstaller/com.android.packageinstaller.TemporaryFileManager}
+11-08 17:12:05.021   491   533 I ActivityManager: Start proc 4472:com.google.android.partnersetup/u0a116 for broadcast {com.google.android.partnersetup/com.google.android.partnersetup.GooglePartnerSetup}
+11-08 17:12:05.033   282   282 I Zygote  : Process 3451 exited due to signal 9 (Killed)
+11-08 17:12:05.090   282   282 I Zygote  : Process 1138 exited due to signal 9 (Killed)
+11-08 17:12:05.586   282   282 I Zygote  : Process 3516 exited due to signal 9 (Killed)
+11-08 17:12:06.305   491   533 I ActivityManager: Start proc 4518:com.google.android.projection.gearhead:shared/u0a121 for broadcast {com.google.android.projection.gearhead/com.google.android.apps.auto.components.app.fzero.FzeroReceiver}
+11-08 17:12:06.965   491   533 I ActivityManager: Start proc 4554:com.google.android.projection.gearhead:car/u0a121 for broadcast {com.google.android.projection.gearhead/com.google.android.apps.auto.carservice.frx.FrxReceiver}
+11-08 17:12:07.018   282   282 I Zygote  : Process 3049 exited due to signal 9 (Killed)
+11-08 17:12:07.288   491   533 I ActivityManager: Start proc 4583:com.google.android.setupwizard/u0a112 for broadcast {com.google.android.setupwizard/com.google.android.setupwizard.deferred.ComponentStateMitigationReceiver}
+11-08 17:12:07.312   282   282 I Zygote  : Process 3865 exited due to signal 9 (Killed)
+11-08 17:12:07.654   491   533 I ActivityManager: Start proc 4607:com.google.android.syncadapters.contacts/u0a134 for broadcast {com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterBroadcastReceiver}
+11-08 17:12:07.676   282   282 I Zygote  : Process 3794 exited due to signal 9 (Killed)
+11-08 17:12:07.772   491   533 I ActivityManager: Start proc 4630:com.google.android.videos/u0a147 for broadcast {com.google.android.videos/com.google.android.apps.play.movies.common.service.pinning.TransferService$Receiver}
+11-08 17:12:07.791   282  4633 I Zygote  : Process 3971 exited due to signal 9 (Killed)
+11-08 17:12:07.910   282   282 I Zygote  : Process 1681 exited due to signal 9 (Killed)
+11-08 17:12:08.635   491   533 I ActivityManager: Start proc 4702:com.google.android.youtube/u0a141 for broadcast {com.google.android.youtube/com.google.android.libraries.youtube.mdx.background.MdxBackgroundScanBootReceiver}
+11-08 17:12:09.114   282   282 I Zygote  : Process 1951 exited due to signal 9 (Killed)
+11-08 17:12:09.246   491   533 I ActivityManager: Start proc 4767:com.google.android.gms.ui/u0a122 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+11-08 17:12:09.336   491   533 I ActivityManager: Start proc 4793:android.process.media/u0a80 for content provider {com.android.providers.downloads/com.android.providers.downloads.DownloadProvider}
+11-08 17:12:11.161   282   282 I Zygote  : Process 3580 exited due to signal 9 (Killed)
+11-08 17:12:11.657   491   533 I ActivityManager: Start proc 4970:com.android.dialer/u0a114 for broadcast {com.android.dialer/com.android.voicemail.impl.scheduling.TaskReceiver}
+11-08 17:12:11.679   282   282 I Zygote  : Process 4005 exited due to signal 9 (Killed)
+11-08 17:12:11.787  1112  2445 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:11.795  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:12.059   491   533 I ActivityManager: Start proc 4999:com.google.android.apps.messaging:rcs/u0a135 for broadcast {com.google.android.apps.messaging/com.google.android.ims.receiver.ProvisioningEventReceiver}
+11-08 17:12:12.561   282   282 I Zygote  : Process 4046 exited due to signal 9 (Killed)
+11-08 17:12:12.654   491   533 I ActivityManager: Start proc 5033:com.google.android.cellbroadcastreceiver/u0a164 for broadcast {com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastReceiver}
+11-08 17:12:13.677  1112  4938 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:13.783   491   521 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+11-08 17:12:13.784   491   532 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+11-08 17:12:13.784   491   532 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+11-08 17:12:13.784   491   532 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+11-08 17:12:13.784   491   532 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+11-08 17:12:13.784   491   532 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.marmalade.blur flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+11-08 17:12:13.923  1112  4938 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:13.977  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:14.384   491   533 I ActivityManager: Start proc 5097:com.google.android.apps.maps/u0a137 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.ugc.ataplace.AtAPlaceService}
+11-08 17:12:17.303  1112  2447 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:17.395  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:18.984   282   282 I Zygote  : Process 4192 exited due to signal 9 (Killed)
+11-08 17:12:20.222  1423  1423 I UrgentSignalsProcessor: UrgentSignalsProcessor.flagUpdated():96 Received flagsUpdated for urgent signal
+11-08 17:12:20.229  1423  1423 I UrgentSignalsProcessor: UrgentSignalsProcessor.processSignals():115 Received signal: id: 576379183
+11-08 17:12:20.349   491   533 I ActivityManager: Start proc 5203:com.google.android.apps.youtube.music/u0a128 for broadcast {com.google.android.apps.youtube.music/com.google.firebase.iid.FirebaseInstanceIdReceiver}
+11-08 17:12:20.422   282   282 I Zygote  : Process 4357 exited due to signal 9 (Killed)
+11-08 17:12:21.244   282   282 I Zygote  : Process 4554 exited due to signal 9 (Killed)
+11-08 17:12:21.418   282   282 I Zygote  : Process 4425 exited due to signal 9 (Killed)
+11-08 17:12:21.646  1112  4842 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:21.664  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:21.921  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:24.606  1112  4938 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:24.636  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:27.378   491   533 I ActivityManager: Start proc 5452:com.google.android.apps.photos/u0a132 for broadcast {com.google.android.apps.photos/com.google.android.apps.photos.experiments.phenotype.full.PhenotypeUpdateBroadcastReceiver}
+11-08 17:12:27.819   491   533 I ActivityManager: Start proc 5480:com.google.android.apps.pixelmigrate/u0a115 for broadcast {com.google.android.apps.pixelmigrate/com.google.android.apps.pixelmigrate.component.PhenotypeUpdateReceiver}
+11-08 17:12:28.231  1112  2447 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:28.418  1112  2447 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:28.451  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:28.742   491   533 I ActivityManager: Start proc 5539:com.google.android.apps.docs/u0a142 for broadcast {com.google.android.apps.docs/com.google.android.libraries.internal.growth.growthkit.internal.experiments.impl.PhenotypeBroadcastReceiver}
+11-08 17:12:29.227   491   533 I ActivityManager: Start proc 5570:com.google.android.projection.gearhead:car/u0a121 for service {com.google.android.projection.gearhead/com.google.android.apps.auto.carservice.service.impl.GearheadCarStartupService}
+11-08 17:12:30.072   282   282 I Zygote  : Process 3177 exited due to signal 9 (Killed)
+11-08 17:12:30.072   282   282 I Zygote  : Process 4607 exited due to signal 9 (Killed)
+11-08 17:12:30.072   491   533 I ActivityManager: Start proc 5650:com.google.android.apps.restore/u0a111 for broadcast {com.google.android.apps.restore/com.google.android.apps.pixelmigrate.component.PhenotypeUpdateReceiver}
+11-08 17:12:30.341   491   533 I ActivityManager: Start proc 5684:com.google.android.calendar/u0a140 for broadcast {com.google.android.calendar/com.google.android.apps.calendar.config.phenotypesupport.broadcast.PhenotypeBroadcastReceiver}
+11-08 17:12:30.381   282   282 I Zygote  : Process 5033 exited due to signal 9 (Killed)
+11-08 17:12:31.097   282   282 I Zygote  : Process 4451 exited due to signal 9 (Killed)
+11-08 17:12:33.330   282   282 I Zygote  : Process 1486 exited due to signal 9 (Killed)
+11-08 17:12:33.668   282   282 I Zygote  : Process 4999 exited due to signal 9 (Killed)
+11-08 17:12:34.178  1112  4938 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:34.253  1112  4938 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:34.325  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:34.720  1112  4934 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:34.817  1112  1112 I GCoreUlr: Unbound from all signal providers.
+11-08 17:12:35.836   282   282 I Zygote  : Process 5203 exited due to signal 9 (Killed)
+11-08 17:12:37.998   491   533 I ActivityManager: Start proc 5817:com.google.android.apps.youtube.music/u0a128 for service {com.google.android.apps.youtube.music/androidx.work.impl.background.systemjob.SystemJobService}
+11-08 17:12:41.329   282   282 I Zygote  : Process 4630 exited due to signal 9 (Killed)
+11-08 17:12:42.480   282   282 I Zygote  : Process 4702 exited due to signal 9 (Killed)
