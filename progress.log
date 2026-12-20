@@ -1,0 +1,33 @@
+18:25:41 emulator ready
+Performing Streamed Install
+Success
+  bash arg: -p
+  bash arg: com.marmalade.blur
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.marmalade.blur, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.marmalade.blur"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.marmalade.blur"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=44ms (0ms mobile, 0ms wifi, 44ms not connected)
+2026-12-20T18:25:54Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp /etc/cloudflared /usr/local/etc/cloudflared]
+2026-12-20T18:25:54Z INF Version 2026.12.2 (Checksum 758796d8fdea3c095a6899865e50a7a80b99d12d63a6e0e881ac14dcb1da51c2)
+2026-12-20T18:25:54Z INF GOOS: linux, GOVersion: go1.27.5, GoArch: amd64
+2026-12-20T18:25:54Z INF Settings: map[ha-connections:1 no-autoupdate:true url:http://127.0.0.1:6080]
+2026-12-20T18:25:54Z INF Generated Connector ID: b28e4c81-ad15-4b5a-a6f1-915a58d33cb4
+2026-12-20T18:25:54Z INF Initial protocol quic
+2026-12-20T18:25:54Z INF ICMP proxy will use 10.0.132.246 as source for IPv4
+2026-12-20T18:25:54Z INF ICMP proxy will use fe80::ff:f0ff:fe0a:95f5 in zone enp39s0 as source for IPv6
+2026-12-20T18:25:54Z WRN The user running cloudflared process has a GID (group ID) that is not within ping_group_range. You might need to add that user to a group within that range, or instead update the range to encompass a group the user is already in by modifying /proc/sys/net/ipv4/ping_group_range. Otherwise cloudflared will not be able to ping this network error="Group ID 1001 is not between ping group 1 to 0"
+2026-12-20T18:25:54Z WRN ICMP proxy feature is disabled error="cannot create ICMPv4 proxy: Group ID 1001 is not between ping group 1 to 0 nor ICMPv6 proxy: socket: permission denied"
+2026-12-20T18:25:54Z INF ICMP proxy will use 10.0.132.246 as source for IPv4
+2026-12-20T18:25:54Z INF ICMP proxy will use fe80::ff:f0ff:fe0a:95f5 in zone enp39s0 as source for IPv6
+2026-12-20T18:25:54Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-12-20T18:25:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=0 event=0 ip=198.41.200.73
+2026-12-20T18:25:55Z INF Registered tunnel connection connIndex=0 connection=22354318-d23e-4018-93f1-48a3a7d9d413 event=0 ip=198.41.200.73 key_exchange=X25519MLKEM768 location=pdx03 protocol=quic signature_algorithm=ECDSA
